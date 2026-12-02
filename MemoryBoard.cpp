@@ -52,7 +52,13 @@ bool MemoryBoard::is_win(const bgf::Player<char>& player) const {
 }
 // board is full , there is no player has win
 bool MemoryBoard::is_draw(const bgf::Player<char>& player) const {
-    return n_moves == 9 && !is_win(player);
+     if (n_moves<9) {
+        return false;
+    }
+    char opp_sym = (player.get_symbol() == 'X') ? 'O' : 'X';
+    bgf::Player<char> opponent("Opponent", opp_sym, bgf::PlayerType::HUMAN);
+
+    return !is_win(player) && !is_win(opponent);
 }
 //full copy of the board
 std::unique_ptr<bgf::Board<char>> MemoryBoard::clone() const {
