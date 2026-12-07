@@ -1,6 +1,9 @@
+
 #include "BoardGame_Framework.h"
 #include "Numerical.h"
 #include "Numerical_UI.h"
+#include "MemoryBoard.h"
+#include "MemoryUI.h"
 #include <iostream>
 #include <limits>
 #include <memory>
@@ -16,13 +19,23 @@ void play_Numeric_TicTacToe() {
     game.run();
 }
 
+void play_Memory_TicTacToe() {
+    auto board = make_shared<MemoryBoard>();
+    auto ui = make_shared<MemoryUI>();
+
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
 int main() {
     while (true) {
         cout << "\n==================================================================\n"
              << "   Welcome to our games project, please choose the game you want.\n"
              << "==================================================================\n"
              << "1. Numerical Tic-Tac-Toe\n"
-             << "2. Memory Tic-Tac-Toe (coming soon)\n"
+             << "2. Memory Tic-Tac-Toe\n"
              << "0. Exit\n"
              << "Choose a game: ";
 
@@ -38,6 +51,9 @@ int main() {
         switch (choice) {
         case 1:
             play_Numeric_TicTacToe();
+            break;
+        case 2:
+            play_Memory_TicTacToe();
             break;
         default:
             cout << "Invalid choice. Try again.\n";
