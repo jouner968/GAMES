@@ -6,7 +6,7 @@
 #include <iostream>
 
 using namespace std;
-
+/*
 void play_Numeric_TicTacToe() {
     //auto ui = make_shared<XOConsoleUI>();
     auto board = make_shared<NumBoard>();
@@ -15,7 +15,7 @@ void play_Numeric_TicTacToe() {
     bgf::GameEngine<int> game(board, players, ui);
     game.run();
 }
-
+*/
 void play_Memory_TicTacToe() {
     auto board = make_shared<MemoryBoard>();
     auto ui = make_shared<MemoryUI>();
@@ -46,9 +46,9 @@ int main() {
         if (choice == 0) break;
 
         switch (choice) {
-        case 1:
-            play_Numeric_TicTacToe();
-            break;
+       // case 1:
+       //     play_Numeric_TicTacToe();
+       //     break;
         case 2:
             play_Memory_TicTacToe();
             break;
