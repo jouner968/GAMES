@@ -4,6 +4,8 @@
 #include "Numerical_UI.h"
 #include "MemoryBoard.h"
 #include "MemoryUI.h"
+#include "FourByFour.h"
+
 #include <iostream>
 #include <limits>
 #include <memory>
@@ -29,15 +31,26 @@ void play_Memory_TicTacToe() {
     game.run();
 }
 
+void play_FourByFour_TicTacToe() {
+    auto board = make_shared<FourByFourBoard>();
+    auto ui = make_shared<FourByFourUI>();
+
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
 int main() {
     while (true) {
         cout << "\n==================================================================\n"
-             << "   Welcome to our games project, please choose the game you want.\n"
-             << "==================================================================\n"
-             << "1. Numerical Tic-Tac-Toe\n"
-             << "2. Memory Tic-Tac-Toe\n"
-             << "0. Exit\n"
-             << "Choose a game: ";
+            << "   Welcome to our games project, please choose the game you want.\n"
+            << "==================================================================\n"
+            << "1. Numerical Tic-Tac-Toe\n"
+            << "2. Memory Tic-Tac-Toe\n"
+            << "3. 4 x 4 Tic-Tac-Toe\n"
+            << "0. Exit\n"
+            << "Choose a game: ";
 
         int choice;
         if (!(cin >> choice)) {
@@ -52,13 +65,20 @@ int main() {
         case 1:
             play_Numeric_TicTacToe();
             break;
+
         case 2:
             play_Memory_TicTacToe();
             break;
+
+        case 3:
+            play_FourByFour_TicTacToe();
+            break;
+
         default:
             cout << "Invalid choice. Try again.\n";
             break;
         }
     }
+
     return 0;
 }
