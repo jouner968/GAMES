@@ -1,4 +1,4 @@
-
+#include <optional>
 #include "BoardGame_Framework.h"
 #include "Numerical.h"
 #include "Numerical_UI.h"
