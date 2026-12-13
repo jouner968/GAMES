@@ -5,6 +5,7 @@
 #include "MemoryBoard.h"
 #include "MemoryUI.h"
 #include "FourByFour.h"
+#include "Pyramid.h"
 
 #include <iostream>
 #include <limits>
@@ -41,6 +42,16 @@ void play_FourByFour_TicTacToe() {
     game.run();
 }
 
+void play_Pyramid_TicTacToe() {
+    auto board = make_shared<PyramidBoard>();
+    auto ui = make_shared<PyramidUI>();
+
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
 int main() {
     while (true) {
         cout << "\n==================================================================\n"
@@ -49,6 +60,7 @@ int main() {
             << "1. Numerical Tic-Tac-Toe\n"
             << "2. Memory Tic-Tac-Toe\n"
             << "3. 4 x 4 Tic-Tac-Toe\n"
+            << "4. Pyramid Tic-Tac-Toe\n"
             << "0. Exit\n"
             << "Choose a game: ";
 
@@ -72,6 +84,10 @@ int main() {
 
         case 3:
             play_FourByFour_TicTacToe();
+            break;
+
+        case 4:
+            play_Pyramid_TicTacToe();
             break;
 
         default:
