@@ -12,6 +12,7 @@
 #include "FiveByFive_Game.h"
 #include "Misere_Game.h"
 #include "WordTTT_Game.h"
+#include "InfinityGame.h"
 
 #include <iostream>
 #include <limits>
@@ -87,16 +88,6 @@ void play5x5(){
     game.run();
 }
 
-/*void play_WordTTT(){
-    auto board = make_shared<WordBoard>();
-    auto ui = make_shared<WordConsoleUI>();
-
-    auto players = ui->setup_players();
-
-    bgf::GameEngine<char> game(board, players, ui);
-    game.run();
-}*/
-
 int main() {
     while (true) {
         cout << "\n==================================================================\n"
@@ -112,6 +103,7 @@ int main() {
             << "8. 5x5 Tic-Tac-Toe\n"
             << "9. Misere game\n"
             << "10. WordTTT Game\n"
+            << "11. Infinity Tic-Tac-Toe\n"
             << "0. Exit\n"
             << "Choose a game: ";
 
@@ -164,6 +156,10 @@ int main() {
         case 10:
             play_word_tictactoe();
             break;
+
+        case 11:
+            play_infinity();
+            break;    
 
         default:
             cout << "Invalid choice. Try again.\n";
