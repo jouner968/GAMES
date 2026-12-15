@@ -1,37 +1,50 @@
 // File with team details and who did which part of the code
 SECTION:       S17, S18
 
-ZIP_FILE:      A3_S17_S18_Part1_Aya_20250364_20251113_20251279_20251519.zip
+ZIP_FILE:      A3_S17/S18_Part2_Aya_20250364_20251113_20251279_20251519.zip
 
-
+----------------------------------------------------------------
 TEAM MEMBER 1
 ID1:           20251113
 NAME1:         Jouner Elia Magdy
-TASKS1:        UML diagram of the framework and XO, Memory Tic-Tac-Toe Board class,
-               private GitHub repo
-FILES1:        MemoryBoard.h, MemoryBoard.cpp
 
+TASKS1:        UML diagram of the framework and XO, Memory Tic-Tac-Toe Board class,
+               private GitHub repo, 5x5 game, wordTTT game, infinityTTT game
+
+FILES1:        MemoryBoard.h, MemoryBoard.cpp, WordTTT_Game.cpp, WordTTT_Game.h
+               FiveByFive_Game.cpp, FiveByFive_Game.h, infinityTTT.cpp, 
+               infinityTTT.h 
+-----------------------------------------------------------------
 TEAM MEMBER 2
 ID2:           20251519
 NAME2:         Marwan Essam Abdulaziz
-TASKS2:        Written explanation of how XO extends the framework, Memory UI class,
-               report cover page and layout
-FILES2:        MemoryUI.h, MemoryUI.cpp
 
+TASKS2:        Written explanation of how XO extends the framework, Memory UI class,
+               the report, 4x4 game, pyramid game,the video
+
+
+FILES2:        MemoryUI.h, MemoryUI.cpp, Pyramid.cpp, Pyramid.h, FourByFour.cpp
+               FourByFour.h
+-----------------------------------------------------------------
 TEAM MEMBER 3
 ID3:           20250364
 NAME3:         Abdelrahman Abdelhamid Abdelrahman
-TASKS3:        Numerical Tic-Tac-Toe Board class, menu in main.cpp,
-               review of UML and explanation
-FILES3:        Numerical.h, Numerical.cpp, main.cpp
 
+TASKS3:        Numerical Tic-Tac-Toe Board class, menu in main.cpp,
+               review of UML and explanation, SUS game, FourInRow game
+
+FILES3:        Numerical.h, Numerical.cpp, SUS_TicTacToe.h, SUS_TicTacToe.cpp,
+               FourInRow.cpp, FourInRow.h, Team.txt for part2, menu.cpp
+-----------------------------------------------------------------
 TEAM MEMBER 4
 ID4:           20251279
 NAME4:         Amr Mohamed Fadl
-TASKS4:        Numerical Tic-Tac-Toe UI class, review of UML and explanation,
-               compiling the report PDF, team.txt and zip
-FILES4:        Numerical_UI.h, team.txt, report PDF
 
+TASKS4:        Numerical Tic-Tac-Toe UI class, review of UML and explanation,
+               team.txt for part1 and zip for part1, GUI, Misere, diamond
+
+FILES4:        Numerical_UI.h, GUI, Misere_Game.cpp, Misere_Game.h,
+               Diamond_Game.cpp, Diamond_Game.h 
+------------------------------------------------------------------
 GITHUB:        https://github.com/jouner968/GAMES
-VIDEO_DESIGN:  (Part 2)
 VIDEO_GUI:     (Part 2)
