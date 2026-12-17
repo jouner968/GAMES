@@ -47,4 +47,4 @@ FILES4:        Numerical_UI.h, GUI, Misere_Game.cpp, Misere_Game.h,
                Diamond_Game.cpp, Diamond_Game.h 
 ------------------------------------------------------------------
 GITHUB:        https://github.com/jouner968/GAMES
-VIDEO_GUI:     (Part 2)
+VIDEO:    https://drive.google.com/file/d/1s_N9EgH_WONXAkL32w5uvOLH6qO9NdLq/view?usp=sharing
